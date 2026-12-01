@@ -1,6 +1,6 @@
 {
   "title": "Test",
-  "updatedAt": "2026-08-27T03:43:16.926Z",
+  "updatedAt": "2026-12-01T08:30:25.805Z",
   "chapters": [
     {
       "id": "chap_mt9rw6ojuwq9l",
@@ -19,6 +19,12 @@
       "title": "Chương 3",
       "order": 3,
       "file": "chapters/chuong-3.json"
+    },
+    {
+      "id": "chap_mx4fp3tjl92mi",
+      "title": "Chương 4",
+      "order": 4,
+      "file": "chapters/chuong-4.json"
     }
   ]
 }
